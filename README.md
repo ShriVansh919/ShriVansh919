@@ -1,60 +1,66 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Shri Vansh">
-</p>
+# Shri Vansh
 
-<p align="center">
-  <img src="assets/typing.svg" alt="typing lines">
-</p>
+Full-stack developer and third-year B.Tech Computer Science student at GLA University, India.
+I build, test and deploy web apps with TypeScript, React, Next.js and Node.js, and Android apps with Flutter.
 
----
+**Looking for a software engineering internship, 2026–27.**
 
-## Currently
+[Portfolio](https://shrivansh.shrivansh.workers.dev) · [Resume](https://shrivansh.shrivansh.workers.dev/resume/) · [LinkedIn](https://www.linkedin.com/in/shri-vansh-56ba33336/) · [LeetCode](https://leetcode.com/u/shri_vansh919/) · [Email](mailto:vanshyadav919@gmail.com)
 
-- Building **ApplyTrack** — a full-stack job-application tracker (Node/Express, PostgreSQL, React)
-- Grinding **120 LeetCode problems** on a 24-week roadmap to an SDE internship
-- Maintaining: React dashboards, Express/Node backends, Flutter apps
-
----
-
-## Tech
-
-| Category | Stack |
-|---|---|
-| Frontend | React · TypeScript · Vite · Tailwind · Bootstrap |
-| Backend | Node.js · Express · REST APIs · JWT |
-| Database | PostgreSQL · SQLite |
-| Mobile | Flutter · Dart · Provider |
-| Tools | Git · GitHub · Linux (Arch/CachyOS, Hyprland) |
-
----
+<a href="https://shrivansh.shrivansh.workers.dev"><img src="assets/portfolio.webp" alt="My portfolio: a 3D room with a desk, bookshelf and bed, where every project is an object to play with"></a>
 
 ## Projects
 
-| Project | Stack | Notes |
-|---|---|---|
-| **ApplyTrack** | Node/Express · PostgreSQL · React | Full-stack job-app tracker, ships this year |
-| **TRIP** | Express · React · SQLite · Leaflet | Trip planner with maps + fuzzy search |
-| **JobPortal** | React · Vite · Firebase · Bootstrap | Job board with favorites |
-| **SkyCast / Weather** | React · TS · Tailwind | Weather dashboard |
-| **Farmers-Marketplace** | Flutter · Provider | Offline-first marketplace (APK) |
-| **AeroLink / url-shortener** | Node · Express | URL shortener + analytics |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Older experiments live in the repo list. The ones that matter are pinned.
+<a href="https://aerolink-5t54.onrender.com"><img src="assets/aerolink.webp" alt="AeroLink's start page, with coloured threads flowing out of the link box"></a>
 
----
+### AeroLink
 
-## Stats
+A link shortener where every click shows up live.
 
-![Stats](https://github-readme-stats.vercel.app/api?username=ShriVansh919&show_icons=true&hide_border=true&theme=github_dark&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ShriVansh919&layout=compact&hide_border=true&theme=github_dark)
+- Live updates through MongoDB change streams and server-sent events
+- Each click is counted in one atomic update
+- 15 server tests against a real MongoDB
 
-## Contribution snake (animated, updates daily)
+React, TypeScript, Express, MongoDB
 
-![snake](https://raw.githubusercontent.com/ShriVansh919/ShriVansh919/output/github-contribution-grid-snake-dark.svg)
+**[Live](https://aerolink-5t54.onrender.com)** · **[Code](https://github.com/ShriVansh919/aerolink)**
 
----
+</td>
+<td width="50%" valign="top">
 
-## Links
+<a href="https://tripintel.shrivansh.workers.dev"><img src="assets/tripintel.webp" alt="TripIntel's start page, with a green 3D globe and a box asking where to go"></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShriVansh919)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanshyadav919@gmail.com)
+### TripIntel
+
+Describe a trip in a sentence and get a costed daily plan on a 3D globe.
+
+- The AI picks cities and nights, and tested code does the rest
+- Web findings with numbers their source doesn't contain are dropped
+- 26,000+ places, 57,000+ sights, 59 tests
+
+Next.js, TypeScript, Three.js, Cloudflare Workers
+
+**[Live](https://tripintel.shrivansh.workers.dev)** · **[Code](https://github.com/ShriVansh919/tripintel)**
+
+</td>
+</tr>
+</table>
+
+| More | What it is | Built with | |
+| --- | --- | --- | --- |
+| **3D Portfolio** | The room above, lit from noon to midnight by custom shaders | Three.js, TypeScript, Blender | [Live](https://shrivansh.shrivansh.workers.dev) · [Code](https://github.com/ShriVansh919/portfolio) |
+| **Kisan Bazaar** | Farm produce app for Android that works without a signal | Flutter, Dart, Provider | [Live](https://shrivansh-kisan-bazaar.netlify.app) · [APK](https://github.com/ShriVansh919/Farmer-Marketplace/releases/tag/v1.0.0) · [Code](https://github.com/ShriVansh919/Farmer-Marketplace) |
+| **SkyCast** | Weather now, by the hour and for the week ahead | React, TypeScript, TanStack Query | [Live](https://shrivansh-skycast.netlify.app) · [Code](https://github.com/ShriVansh919/Weather) |
+
+## Skills
+
+- **Languages:** TypeScript, JavaScript, Java, Dart, HTML, CSS
+- **Web and mobile:** React, Next.js, Tailwind CSS, Three.js, Flutter
+- **Backend and data:** Node.js, Express, REST APIs, MongoDB, SQLite, Firebase
+- **Testing and tools:** Vitest, Supertest, Git, Linux, Cloudflare Workers
+- **Problem solving:** 85+ [LeetCode](https://leetcode.com/u/shri_vansh919/) problems solved in Java
+- **Learning now:** PostgreSQL, Redis, Docker, Python
