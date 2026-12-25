@@ -3,7 +3,7 @@
 Full-stack developer and third-year B.Tech Computer Science student at GLA University, India.
 I build, test and deploy web apps with TypeScript, React, Next.js and Node.js, and Android apps with Flutter.
 
-**Looking for a software engineering internship, 2026–27.**
+**Open to software engineering internships and full-time roles.**
 
 [Portfolio](https://shrivansh.shrivansh.workers.dev) · [Resume](https://shrivansh.shrivansh.workers.dev/resume/) · [LinkedIn](https://www.linkedin.com/in/shri-vansh-56ba33336/) · [LeetCode](https://leetcode.com/u/shri_vansh919/) · [Email](mailto:vanshyadav919@gmail.com)
 
