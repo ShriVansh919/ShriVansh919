@@ -73,6 +73,7 @@ TypeScript, WebGL, WebSockets, Cloudflare Durable Objects
 | --- | --- | --- | --- |
 | **3D Portfolio** | The room above, lit from noon to midnight by custom shaders | Three.js, TypeScript, Blender | [Live](https://shrivansh.shrivansh.workers.dev) · [Code](https://github.com/ShriVansh919/portfolio) |
 | **Kisan Bazaar** | Farm produce app for Android that works without a signal | Flutter, Dart, Provider | [Live](https://shrivansh-kisan-bazaar.netlify.app) · [APK](https://github.com/ShriVansh919/Farmer-Marketplace/releases/tag/v1.0.0) · [Code](https://github.com/ShriVansh919/Farmer-Marketplace) |
+| **SyncNote** | Design preview of a notes app, on a page that bends like paper. Live sync comes next | JavaScript, WebGL | [Try it](https://syncnote.shrivansh.workers.dev) · [Code](https://github.com/ShriVansh919/syncnote) |
 | **SkyCast** | Weather now, by the hour and for the week ahead | React, TypeScript, TanStack Query | [Live](https://shrivansh-skycast.netlify.app) · [Code](https://github.com/ShriVansh919/Weather) |
 
 ## Skills
