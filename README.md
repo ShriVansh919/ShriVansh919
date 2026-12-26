@@ -76,6 +76,10 @@ TypeScript, WebGL, WebSockets, Cloudflare Durable Objects
 | **SyncNote** | Design preview of a notes app, on a page that bends like paper. Live sync comes next | JavaScript, WebGL | [Try it](https://syncnote.shrivansh.workers.dev) · [Code](https://github.com/ShriVansh919/syncnote) |
 | **SkyCast** | Weather now, by the hour and for the week ahead | React, TypeScript, TanStack Query | [Live](https://shrivansh-skycast.netlify.app) · [Code](https://github.com/ShriVansh919/Weather) |
 
+## Training
+
+**Flutter Hybrid Mobile App Development**, Beta-Labs. 90-hour program with a certificate, June to July 2026.
+
 ## Skills
 
 - **Languages:** TypeScript, JavaScript, Java, Dart, HTML, CSS
