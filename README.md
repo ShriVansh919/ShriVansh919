@@ -48,6 +48,25 @@ Next.js, TypeScript, Three.js, Cloudflare Workers
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://collabboard.shrivansh.workers.dev"><img src="assets/collabboard.webp" alt="A CollabBoard board: four people drawing a winter fest plan together in inks that mix"></a>
+
+### CollabBoard
+
+A whiteboard you draw on together, with drawing games. Everyone gets a clear sheet, inks mix where they cross, and the pile peels apart.
+
+- Lines reach the other screens while they are drawn, one SQLite-backed Durable Object per board
+- Works offline and catches up, with undo and a full replay of every board
+- Three games for friends plus a daily picture, with secrets kept on the server. 45 tests
+
+TypeScript, WebGL, WebSockets, Cloudflare Durable Objects
+
+**[Live](https://collabboard.shrivansh.workers.dev)** · **[Play](https://collabboard.shrivansh.workers.dev/play)** · **[Code](https://github.com/ShriVansh919/collabboard)**
+
+</td>
+</tr>
 </table>
 
 | More | What it is | Built with | |
@@ -59,8 +78,8 @@ Next.js, TypeScript, Three.js, Cloudflare Workers
 ## Skills
 
 - **Languages:** TypeScript, JavaScript, Java, Dart, HTML, CSS
-- **Web and mobile:** React, Next.js, Tailwind CSS, Three.js, Flutter
-- **Backend and data:** Node.js, Express, REST APIs, MongoDB, SQLite, Firebase
+- **Web and mobile:** React, Next.js, Tailwind CSS, Three.js, WebGL, Flutter
+- **Backend and data:** Node.js, Express, REST APIs, WebSockets, MongoDB, SQLite, Firebase
 - **Testing and tools:** Vitest, Supertest, Git, Linux, Cloudflare Workers
 - **Problem solving:** 85+ [LeetCode](https://leetcode.com/u/shri_vansh919/) problems solved in Java
 - **Learning now:** PostgreSQL, Redis, Docker, Python
